@@ -104,11 +104,11 @@
 <tr>
 
 <td width="50%" valign="top">
-💻 CodeMedic
+###💻 CodeMedic
 
 An AI-assisted DSA learning platform that diagnoses students' coding weaknesses, analyzes problem-solving approaches, and helps improve algorithmic thinking.
 
-Tech Stack: React Supabase Gemini AI JavaScript
+**Tech Stack:** `React` `JavaScript` `Supabase` `PostgreSQL` `Gemini AI` `Vite` `CSS`
 
 ✨ Features
 -AI-powered code analysis and approach evaluation
@@ -122,11 +122,11 @@ Tech Stack: React Supabase Gemini AI JavaScript
 </td>
 
 <td width="50%" valign="top">
-🏥 HealthGuard AI
+###🏥 HealthGuard AI
 
 An AI-powered healthcare platform focused on intelligent patient monitoring, emergency assistance, and smart clinical decision support.
 
-Tech Stack: React FastAPI Supabase PostgreSQL Gemini AI
+**Tech Stack:** `React` `Vite` `TypeScript` `Tailwind CSS` `Python` `Flask` `LSTM` `Prophet` `LangChain` `Supabase` `PostgreSQL`
 
 ✨ Features
 -AI-powered clinical assistance
