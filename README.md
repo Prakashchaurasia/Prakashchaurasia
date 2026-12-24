@@ -104,7 +104,7 @@
 <tr>
 
 <td width="50%" valign="top">
-###💻 CodeMedic
+### 💻 CodeMedic
 
 An AI-assisted DSA learning platform that diagnoses students' coding weaknesses, analyzes problem-solving approaches, and helps improve algorithmic thinking.
 
@@ -122,7 +122,7 @@ An AI-assisted DSA learning platform that diagnoses students' coding weaknesses,
 </td>
 
 <td width="50%" valign="top">
-###🏥 HealthGuard AI
+### 🏥 HealthGuard AI
 
 An AI-powered healthcare platform focused on intelligent patient monitoring, emergency assistance, and smart clinical decision support.
 
