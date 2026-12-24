@@ -8,11 +8,11 @@
 
 <p align="center">
   <a href="https://leetcode.com/u/Prakash30012006/">
-    <img src="https://img.shields.io/badge/LeetCode-Max%201590-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
+    <img src="https://img.shields.io/badge/LeetCode-Max%201730-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
   </a>
 
   <a href="https://codeforces.com/profile/Prakashkr33">
-    <img src="https://img.shields.io/badge/Codeforces-Max%201025-blue?style=for-the-badge&logo=codeforces&logoColor=white" />
+    <img src="https://img.shields.io/badge/Codeforces-Max%201223-blue?style=for-the-badge&logo=codeforces&logoColor=white" />
   </a>
 
   <a href="https://acrobat.adobe.com/id/urn:aaid:sc:AP:6c93724f-3882-430a-81b7-34cdd0e64952">
@@ -155,14 +155,14 @@ Recruiters at top engineering companies value strong algorithmic thinking. Here'
 </tr>
 
 <tr>
-<td><b>500+</b> DSA Problems Solved</td>
-<td><b>LeetCode:</b> 1590 Max Rating</td>
+<td><b>950+</b> DSA Problems Solved</td>
+<td><b>LeetCode:</b> 1730+ Max Rating</td>
 <td>👨‍💼 Coordinator – Student Developer Club (SDC)</td>
 </tr>
 
 <tr>
-<td><b>400+</b> LeetCode Problems Solved</td>
-<td><b>Codeforces:</b> 1025 Max Rating</td>
+<td><b>650+</b> LeetCode Problems Solved</td>
+<td><b>Codeforces:</b> 1220+ Max Rating</td>
 <td>🏆 Participated in National Level Hackathons</td>
 </tr>
 
