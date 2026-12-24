@@ -104,6 +104,44 @@
 <tr>
 
 <td width="50%" valign="top">
+💻 CodeMedic
+
+An AI-assisted DSA learning platform that diagnoses students' coding weaknesses, analyzes problem-solving approaches, and helps improve algorithmic thinking.
+
+Tech Stack: React Supabase Gemini AI JavaScript
+
+✨ Features
+-AI-powered code analysis and approach evaluation
+-Identifies weak DSA topics and improvement areas
+-Progressive hints for guided problem-solving
+-Tracks problem-solving progress and performance
+-Personalized DSA practice and revision
+
+[![Source Code](https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prakashchaurasia/CodeMedic)
+
+</td>
+
+<td width="50%" valign="top">
+🏥 HealthGuard AI
+
+An AI-powered healthcare platform focused on intelligent patient monitoring, emergency assistance, and smart clinical decision support.
+
+Tech Stack: React FastAPI Supabase PostgreSQL Gemini AI
+
+✨ Features
+-AI-powered clinical assistance
+-SOS emergency alert system
+-Real-time ambulance tracking
+-Electronic Health Records (EHR)
+-ICU and patient monitoring dashboards
+
+[![Source Code](https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prakashchaurasia/HealthGuard-AI)
+
+
+</td>
+<tr>
+
+<td width="50%" valign="top">
 
 ### 🩺 HealthOS
 
@@ -117,7 +155,7 @@ An AI-powered healthcare platform focused on intelligent patient management, app
 - Responsive dashboard
 - Modern UI/UX
 
-[![Source Code](https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white)](YOUR_REPO_LINK)
+[![Source Code](https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prakashchaurasia/healthOS)
 
 </td>
 
